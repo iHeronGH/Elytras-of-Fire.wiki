@@ -1,10 +1,8 @@
-# Tribes
-
 Elytras of Fire comes with the 7 Pyrrhian tribes featured in Wings of Fire: the IceWings, MudWings, NightWings, RainWings, SandWings, SeaWings, and SkyWings. Read more on them below!
 
 ---
 
-## IceWings
+# IceWings
 
 > *"The IceWings are pristine with respect to both their appearance and their battle prowess. Cruel, serrated claws and their unique frost breath make this tribe nightmarish to combat, especially in the frigid lands they call home."*<br><br>
 > *\- H*
