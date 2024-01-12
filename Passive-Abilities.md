@@ -27,8 +27,8 @@ Rejuvenation is a [MudWing](https://github.com/iHeronGH/Elytras-of-Fire/wiki/Tri
 
 Sibling Bond is a [MudWing](https://github.com/iHeronGH/Elytras-of-Fire/wiki/Tribes#mudwings) passive ability. It gives variable levels of Speed depending on how many other MudWings are around the user and whether Rejuvenation is active.
 
-| Level |    Activation     |                         Effect                         | Charge Duration | Cooldown |
-| :---: | :---------------: | :----------------------------------------------------: | :-------------: | :------: |
+| Level |    Activation     |                                  Effect                                 | Charge Duration | Cooldown |
+| :---: | :---------------: | :---------------------------------------------------------------------: | :-------------: | :------: |
 |   1   | 2 nearby MudWings | Speed 1 (1s)<br>Speed 2 if [Rejuvenation](#rejuvenation) is active (1s) |       ---       |   ---    |
 
 ---
@@ -77,9 +77,9 @@ Torrent is a [SeaWing](https://github.com/iHeronGH/Elytras-of-Fire/wiki/Tribes#s
 
 | Level |            Ability             |  Interaction   |
 | :---: | :----------------------------: | :------------: |
-|   1+   | [Tidal Wave](#tidal-wave) | Poison 2 (3s)  |
-|   1+   | [Tidal Wave](#tidal-wave) | Poison 4 (3s)  |
-|   1+   | [Tail Flail](#tail-flail) | Blindness (7s) |
+|   1   |   [Tidal Wave](#tidal-wave)    | Poison 2 (3s)  |
+|   2   |   [Tidal Wave](#tidal-wave)    | Poison 4 (3s)  |
+|   2   |   [Tail Flail](#tail-flail)    | Blindness (7s) |
 
 ---
 
