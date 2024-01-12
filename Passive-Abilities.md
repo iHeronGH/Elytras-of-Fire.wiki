@@ -89,7 +89,7 @@ True Blessing is a [SeaWing](https://github.com/iHeronGH/Elytras-of-Fire/wiki/Tr
 
 | Level |                              Activation                              |                                               Effect                                                | Charge Duration | Cooldown |
 | :---: | :------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------: | :-------------: | :------: |
-|   1   | Charge [Ocean's Blessing](#tribe-abilities) while submerged in water | Dolphin's Grace (1s) while swimming<br>Speed 4 (4s) while swimming<br>Regeneration 1 (3s) every 15s |       5s        |   ---    |
+|   1   | Charge [Ocean's Blessing](https://github.com/iHeronGH/Elytras-of-Fire/wiki/Active-Abilities#secondary-abilities) while submerged in water | Dolphin's Grace (1s) while swimming<br>Speed 4 (4s) while swimming<br>Regeneration 1 (3s) every 15s |       5s        |   ---    |
 
 ---
 
